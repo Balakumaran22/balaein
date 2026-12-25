@@ -13,9 +13,16 @@ Omega-only clone of `repository.eintamil` / `plugin.video.einthusan`, enhanced f
 ## Structure
 
 * `omega/plugin.video.balaein/` — Video add-on (`plugin.video.balaein` v1.0.0)
-* `omega/repository.balaein/` — Kodi repository add-on (`repository.balaein` v1.0.0, Omega-only)
+* `omega/repository.balaein/` — Kodi repository add-on (`repository.balaein` v1.0.1, Omega-only)
 * `omega/zips/` — Packaged add-on zips, `addons.xml`, and `addons.xml.md5`
 * `_addon_xml_generator.py` — Rebuilds zips and repository metadata for `omega/`
+
+## Install via Repository
+
+1. In Kodi 21, enable **Settings → System → Add-ons → Unknown sources**.
+2. Go to **Settings → File manager → Add source** and enter `https://balakumaran22.github.io/balaein/`.
+3. Go to **Add-ons → Install from zip file**, open that source and select `repository.balaein-1.0.1.zip`.
+4. Choose **Install from repository → balaein Kodi Repository** and install **balaein**.
 
 ## Install Directly from Zip
 
@@ -34,7 +41,7 @@ Whenever you bump a version in `omega/<addon>/addon.xml`, run from the repo root
 python3 _addon_xml_generator.py
 ```
 
-Repository URLs in `omega/repository.balaein/addon.xml` point to `https://github.com/Balakumaran22/balaein`. Note that Kodi's built-in updater cannot authenticate against a Private GitHub repository directly; for private use, install the zip locally or use `repository.github` with a read-only token.
+Repository URLs in `omega/repository.balaein/addon.xml` point to GitHub Pages (`https://balakumaran22.github.io/balaein/`), served from the root of `main`.
 
 ---
 Credits: https://github.com/humla/, https://github.com/reasonsrepo/, https://github.com/eintamil/

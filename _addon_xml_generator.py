@@ -305,7 +305,36 @@ class Generator:
             )
 
 
+def write_index(release):
+    """
+    Copies the newest repository zip to the repo root and writes an index.html
+    that Kodi's file manager can browse on GitHub Pages.
+    """
+    addon_id = "repository.balaein"
+    version = ElementTree.parse(
+        os.path.join(release, addon_id, "addon.xml")
+    ).getroot().get("version")
+    name = "{}-{}.zip".format(addon_id, version)
+
+    for old in os.listdir("."):
+        if old.startswith(addon_id + "-") and old.endswith(".zip"):
+            os.remove(old)
+    shutil.copy(os.path.join(release, "zips", addon_id, name), name)
+
+    with open("index.html", "w", encoding="utf-8", newline="\n") as f:
+        f.write(
+            "<!DOCTYPE html>\n"
+            '<html lang="en">\n'
+            '<head><meta charset="utf-8"><title>balaein Kodi Repository</title></head>\n'
+            "<body>\n"
+            '<a href="{0}">{0}</a>\n'
+            "</body>\n"
+            "</html>\n".format(name)
+        )
+
+
 if __name__ == "__main__":
     for release in [r for r in KODI_VERSIONS if os.path.exists(r)]:
         print(release)
         Generator(release)
+        write_index(release)

@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="repository.balaein" name="balaein Kodi Repository" version="1.0.0"
+<addon id="repository.balaein" name="balaein Kodi Repository" version="1.0.1"
     provider-name="balaein">
     <extension point="xbmc.addon.repository" name="balaein Kodi Repository">
         <dir minversion="21.0.0">
-            <info compressed="false">https://github.com/Balakumaran22/balaein/raw/main/omega/zips/addons.xml</info>
-            <checksum>https://github.com/Balakumaran22/balaein/raw/main/omega/zips/addons.xml.md5</checksum>
-            <datadir zip="true">https://github.com/Balakumaran22/balaein/raw/main/omega/zips/</datadir>
+            <info compressed="false">https://balakumaran22.github.io/balaein/omega/zips/addons.xml</info>
+            <checksum>https://balakumaran22.github.io/balaein/omega/zips/addons.xml.md5</checksum>
+            <datadir zip="true">https://balakumaran22.github.io/balaein/omega/zips/</datadir>
         </dir>
     </extension>
     <extension point="xbmc.addon.metadata">
