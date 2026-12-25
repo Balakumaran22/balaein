@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<settings>
+   <category label="General">
+      <setting type="lsep" label="Login"/>
+      <setting type="bool" label="Account Login" id="login_enabled" default="false" />
+      <setting subsetting="true" type="text" label="Username" id="login_username" enable="eq(-1,true)" default="" />
+      <setting subsetting="true" type="text" label="Password" id="login_password" option="hidden" enable="eq(-2,true)+!eq(-1,)" default="" />
+      <setting type="lsep" label="Startup"/>
+      <setting type="labelenum" label="Default Language" id="default_language" values="Ask every time|Tamil|Hindi|Telugu|Malayalam|Kannada|Bengali|Marathi|Punjabi" default="Ask every time" />
+      <setting type="lsep" label="Performance"/>
+      <setting type="bool" label="Cache Login Session (Faster Playback)" id="cache_session" default="true" />
+      <setting type="labelenum" label="Pages to Load at Once" id="pages_per_load" values="1|2|3|4|5" default="2" />
+      <setting type="lsep" label="Advanced Settings"/>
+      <setting type="text" label="Base URL" id="base_url" default="https://einthusan.tv" />
+      <setting type="bool" label="Debug Logging" id="log_level_debug" default="false" />
+      <setting type="text" id="retry_key" visible="false" default="default" />
+   </category>
+   <category label="Menus">
+      <setting type="lsep" label="Visible Menu Items"/>
+      <setting type="bool" label="Featured" id="show_featured" default="true" />
+      <setting type="bool" label="Recently Added" id="show_recent" default="true" />
+      <setting type="bool" label="Most Watched" id="show_most_watched" default="true" />
+      <setting type="bool" label="Staff Picks" id="show_staff_picks" default="true" />
+      <setting type="bool" label="A-Z" id="show_alpha" default="true" />
+      <setting type="bool" label="Year" id="show_year" default="true" />
+      <setting type="bool" label="Rating" id="show_rating" default="true" />
+      <setting type="bool" label="Search" id="show_search" default="true" />
+   </category>
+   <category label="Display">
+      <setting type="lsep" label="Movie Cards"/>
+      <setting type="labelenum" label="Movie Page View Mode" id="movie_view_mode" values="Auto (Remember Last)|Default (Kodi)|List|Poster|IconWall|Shift|InfoWall|WideList|Wall|Banner|FanArt" default="Auto (Remember Last)" />
+      <setting type="text" id="saved_view_id" visible="false" default="" />
+      <setting type="labelenum" label="Ultra HD Label Style" id="uhd_tag_style" values="Blue - Ultra HD|[4K UHD]|[UHD]|Clean" default="Blue - Ultra HD" />
+      <setting type="bool" label="Show Quality Tag in Plot" id="show_quality_in_plot" default="true" />
+      <setting type="bool" label="Use Movie Artwork as Background Fanart" id="use_movie_fanart" default="true" />
+   </category>
+</settings>
